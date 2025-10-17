@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotnetAssignment9_LINQ_Aggregation", "DotnetAssignment9_LINQ_Aggregation\DotnetAssignment9_LINQ_Aggregation.csproj", "{2714901B-A52C-4BA5-81A7-BDE6B3176A84}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2714901B-A52C-4BA5-81A7-BDE6B3176A84}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2714901B-A52C-4BA5-81A7-BDE6B3176A84}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2714901B-A52C-4BA5-81A7-BDE6B3176A84}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2714901B-A52C-4BA5-81A7-BDE6B3176A84}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C005790D-3D86-4371-B3FA-1CE3203936E5}
+	EndGlobalSection
+EndGlobal
